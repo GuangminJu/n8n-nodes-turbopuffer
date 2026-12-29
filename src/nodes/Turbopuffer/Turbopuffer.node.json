@@ -1,0 +1,21 @@
+{
+  "node": "n8n-nodes-turbopuffer.turbopuffer",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Data & Storage", "AI"],
+  "subcategories": {
+    "AI": ["Vector Stores", "Tools"]
+  },
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://turbopuffer.com/docs/auth"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://turbopuffer.com/docs/api"
+      }
+    ]
+  }
+}
