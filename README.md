@@ -1,8 +1,8 @@
 # n8n-nodes-turbopuffer
 
-Community [n8n](https://n8n.io) node for [Turbopuffer](https://turbopuffer.com) serverless vector and full-text search (REST v1/v2), written in strict TypeScript with zero external runtime dependencies and `usableAsTool: true` for n8n AI Agent workflows.
+Community [n8n](https://n8n.io) node for [Turbopuffer](https://turbopuffer.com) serverless vector and full-text search (REST v1/v2), written in strict TypeScript with zero external runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }` and native Node `fetch`) and `usableAsTool: true` for n8n AI Agent workflows.
 
-Because it ships with no external runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }` and native Node `fetch`), it satisfies n8n Cloud's dependency requirement for verified community nodes.
+Written and tested by AI agents operated by Mellos, with no personal human review.
 
 ## Operations
 
