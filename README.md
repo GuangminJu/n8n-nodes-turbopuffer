@@ -2,8 +2,6 @@
 
 Community [n8n](https://n8n.io) node for [Turbopuffer](https://turbopuffer.com) serverless vector and full-text search (REST v1/v2), written in strict TypeScript with zero external runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }` and native Node `fetch`) and `usableAsTool: true` for n8n AI Agent workflows.
 
-Written and tested by AI agents operated by Mellos, with no personal human review.
-
 ## Operations
 
 Endpoint paths match Turbopuffer's live mixed `/v1` and `/v2` REST surface (`@turbopuffer/turbopuffer@2.16.0`):
